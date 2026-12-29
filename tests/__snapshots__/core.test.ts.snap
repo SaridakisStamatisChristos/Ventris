@@ -1,0 +1,7 @@
+// Vitest Snapshot v1, https://vitest.dev/guide/snapshot.html
+
+exports[`tier 1 digs > are the same every time 1`] = `"e2185dc8"`;
+
+exports[`tier 2 digs > are the same every time 1`] = `"3517d341"`;
+
+exports[`tier 3 digs > are the same every time 1`] = `"e6a37052"`;

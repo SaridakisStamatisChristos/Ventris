@@ -1,0 +1,25 @@
+{
+  "name": "ventris",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Every seed invents a lost language and its script. You decipher the tablets.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "test": "vitest run",
+    "e2e": "playwright test",
+    "census": "tsx scripts/census.ts"
+  },
+  "devDependencies": {
+    "@fontsource-variable/cabin": "^6.0.1",
+    "@fontsource/hammersmith-one": "^6.0.0",
+    "@playwright/test": "^1.66.1",
+    "@types/node": "^26.6.12",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
