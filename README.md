@@ -1,6 +1,6 @@
 # Ventris
 
-**Play: https://saridakisstamatischristos.github.io/Ventis/**
+**Play: https://saridakisstamatischristos.github.io/Ventris/**
 
 A palace burned, and the fire baked its clay records hard. Nobody alive can read them.
 
